@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Метаданные страницы -->
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex, follow">
+    <meta name="keywords" content="Arina Safronova, Web Technologies, HTML5, CSS, C#, EUAS">
+    <meta name="description" content="First-year Web Technologies student at EUAS. Sharing my learning journey in frontend, backend and web design.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link href="styles/style.css" rel="stylesheet">
+
+    <script>
+    if (window.jQuery) $(document).ready(function(){
+
+        // Подгружаем navbar из отдельного файла nav.html
+        $("#navhere").load("nav.html");
+    });
+    </script>
+
+    <title>Arina Safronova | Web Technologies Student</title>
+
+</head>
+<body>
+
+<!-- Контейнер, куда подгружается навигация -->
+<div id="navhere">
+<!-- Навигационная панель сайта -->
+<nav class="navbar navbar-light fixed-top navbar-expand-lg"
+     style="background-color:#fff7fb; box-shadow:0 2px 10px rgba(244, 89, 153, 0.15);">
+<!-- Контейнер Bootstrap для красивых отступов -->
+     <div class="container">
+<!-- Логотип. При нажатии на него происходит прокрутка к секции #home -->
+<a href="#home" class="navbar-brand">
+<!-- Изображение логотипа -->
+    <img src="images/logo.png" 
+    alt="Logo" 
+    style="height:60px; border-radius:10px;">
+</a>
+<!-- Кнопка-гамбургер для мобильной версии -->
+<button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+<!-- Иконка гамбургера -->
+    <span class="navbar-toggler-icon"></span>
+</button>
+
+<!-- Меню, которое будет сворачиваться на маленьких экранах -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+<!-- Список ссылок меню.
+ms-auto выравнивает ссылки по правому краю -->
+      <div class="navbar-nav ms-auto">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About Me</a>
+        <a href="#whatido" class="nav-link">What I Do</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#goals" class="nav-link">My Goals</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+</div>
+
+<!-- ========================= HERO ========================= -->
+<section id="home" class="py-5">
+
+<!-- Bootstrap контейнер -->
+    <div class="container">
+
+<!-- Выравнивание элементов -->
+        <div class="row align-items-center g-5">
+
+<!-- левая колонка (изображение) -->
+            <div class="col-lg-5 text-center">
+                <img src="images/myphoto.jpg"
+                     class="img-fluid rounded-4 shadow border-pink"
+                     style="max-height: 480px; width: 100%; object-fit: cover;">
+            </div>
+
+<!-- правая колонка (текст) -->
+            <div class="col-lg-7 d-flex flex-column justify-content-center text-start">
+
+                <h1 class="display-3 fw-bold pinyon">Arina Safronova</h1>
+                <p class="fs-5 text-muted">First-Year Web Technologies Student</p>
+
+<!-- кнопки -->
+                <div class="d-flex gap-3 mt-4">
+                    <a href="#whatido" class="btn btn-sm px-4 py-2 rounded-pill"
+                       style="background-color:#f45999;color:white;">
+                        What I Do →
+                    </a>
+
+                    <a href="https://safr0ra.github.io/#projects" class="btn btn-sm px-4 py-2 rounded-pill"
+                       style="background-color:#f45999;color:white;">
+                        My Projects →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= ABOUT ========================= -->
+<section id="about" class="section-padding">
+    <div class="container">
+        <div class="row align-items-start g-5">
+
+<!-- текстовая часть -->
+            <div class="col-lg-7 text-start">
+
+<!-- заголовок -->
+                <h1 class="display-3 fw-bold">Hi!</h1>
+
+<!-- описание -->
+                <p class="lead fs-3 pink-accent">
+I'm a first-year Web Technologies student who enjoys creating content about my learning process. I share practical knowledge, code examples, and insights from my studies with those interested in web development.
+Your feedback and ideas help me improve, so feel free to let me know what topics or formats you'd like to see more of.
+                </p>
+
+<!-- кнопка -->
+                <a href="#contact" class="btn btn-sm px-4 py-2 rounded-pill"
+                   style="background-color:#f45999;color:white;">
+                    Get In Touch →
+                </a>
+            </div>
+
+<!-- изображения справа -->
+            <div class="col-lg-5 d-flex flex-column align-items-end gap-3">
+                <img src="images/smoll1.jpg"
+                     class="img-fluid rounded-4 border-pink"
+                     style="max-width: 260px;">
+
+                <img src="images/smoll2.jpg"
+                     class="img-fluid rounded-4 border-pink"
+                     style="max-width: 260px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= WHAT I DO ========================= -->
+<section id="whatido" class="section-padding">
+
+    <div class="container">
+        <h2 class="text-center mb-5 pinyon">What I Do</h2>
+
+<!-- карточки -->
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="images/html-frontend.jpg" class="card-img-top border-pink">
+                    <div class="card-body text-center">
+                        <h3>HTML5 & Frontend</h3>
+                        <p>
+                         First-year Web Technologies student focusing on HTML5, CSS, and modern frontend development. Sharing practical examples and projects from my studies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="images/csharp.jpg" class="card-img-top border-pink">
+                    <div class="card-body text-center">
+                        <h3>C# Development</h3>
+                        <p>
+                            Learning C# and backend development. Showing how to work with code, solve problems, and build application logic.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="images/web-design.jpg" class="card-img-top border-pink">
+                    <div class="card-body text-center">
+                        <h3>Web Design</h3>
+                        <p>
+                            Studying UI/UX design and visual interfaces. Creating design concepts and implementing them in web projects.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= EXPERIENCE ========================= -->
+<section id="experience" class="section-padding">
+    <div class="container">
+        <div class="row">
+
+<!-- левая колонка -->
+            <div class="col-lg-4 d-flex align-items-center">
+                <div>
+                    <h2 class="pink-accent pinyon">Experience</h2>
+                </div>
+            </div>
+
+<!-- правая колонка -->
+            <div class="col-lg-8 d-flex flex-column justify-content-center gap-3">
+                <div class="card border-0 shadow-sm flex-row align-items-center p-2">
+                    <img src="images/html-frontend.jpg"
+                         style="width:120px;height:90px;object-fit:cover;"
+                         class="rounded-3 border-pink me-3">
+
+                    <div>
+                        <h5 class="pink-accent mb-1">My First Steps in Frontend</h5>
+                        <p class="mb-0">Сompleted my first HTML5 projects. Learned to work confidently with VS Code, Git and Xampp. Feeling good progress in just a few months of study.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm flex-row align-items-center p-2">
+                    <img src="images/csharp.jpg"
+                         style="width:120px;height:90px;object-fit:cover;"
+                         class="rounded-3 border-pink me-3">
+
+                    <div>
+                        <h5 class="pink-accent mb-1">C# Journey</h5>
+                        <p class="mb-0">
+                            Actively learning C# and .NET. Already built several console applications and started understanding backend logic. Visual Studio has become my main tool.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm flex-row align-items-center p-2">
+                    <img src="images/web-design.jpg"
+                         style="width:120px;height:90px;object-fit:cover;"
+                         class="rounded-3 border-pink me-3">
+
+                    <div>
+                        <h5 class="pink-accent mb-1">Design & Creativity</h5>
+                        <p class="mb-0">
+                            Improving my skills in Adobe Photoshop. Combining design knowledge with development to create better web interfaces. Excited to see how far I can go this year.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ========================= EDUCATION ========================= -->
+<section id="education" class="section-padding">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+                <img src="images/mainor.jpg"
+                     class="img-fluid rounded-4 shadow border-pink">
+            </div>
+
+            <div class="col-lg-7">
+                <h3 class="pink-accent">Education</h3>
+                <p>
+                    I am currently in my first year of the Web Technologies program at the Estonian Entrepreneurship University of Applied Sciences (EUAS) — one of Estonia’s leading private universities of applied sciences.
+Located in the innovative Ülemiste City business campus, the program combines strong practical skills in frontend and backend development, web design, and modern software engineering. I am actively developing my expertise in HTML5, CSS, JavaScript, C#, .NET, UI/UX design, and essential development tools.
+This environment allows me to gain real hands-on experience while studying in an international setting with students from over 35 countries.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ========================= GOALS ========================= -->
+<section id="goals" class="section-padding">
+    <div class="container">
+        <h1 class="display-3 fw-bold pinyon">My Goals</h1>
+        <div class="row">
+            <div class="col-lg-6">
+                <h4>Next Year</h4>
+                <ul>
+                    <li>Create and complete 8–10 practical mini-projects</li>
+                    <li>Master essential tools: VS Code, Git/GitHub, Visual Studio</li>
+                    <li>Improve technical English and communication skills</li>
+                    <li>Successfully complete the first academic year with strong results</li>
+                    <li>Build a solid foundation in HTML5 and responsive design</li>
+                    <li>Gain confidence in C# and .NET backend development</li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <h4>Next 5 Years</h4>
+                <ul>
+                    <li>Graduate from EUAS with a strong portfolio</li>
+                    <li>Become a confident full-stack web developer</li>
+                    <li>Build several complete full-stack applications</li>
+                    <li>Develop a recognizable personal brand</li>
+                    <li>Secure a junior or middle-level position in a tech company in Estonia or Europe</li>
+                    <li>Full-stack developer</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= CONTACT ========================= -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <h1 class="contact-title">
+            Let's connect and develop together
+        </h1>
+        <div class="contact-row">
+
+
+
+    <div class="contact-block">
+        <div class="label">EMAIL</div>
+        <div class="value">safronovaa.arinaa@gmail.com</div>
+    </div>
+
+    <div class="contact-block">
+        <div class="label">SOCIALS</div>
+        <div class="socials">
+<a href="https://www.linkedin.com/in/arina-safronova-70097b381" target="_blank" rel="noopener noreferrer">
+                <img src="images/linkedin.png" alt="LinkedIn">
+            </a>
+            <a href="https://github.com/safr0ra" target="_blank" rel="noopener noreferrer">
+                <img src="images/github.png" alt="GitHub">
+            </a>
+</div>
+    </div>
+</div>
+    </div>
+</section>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="fixed-bottom">
+  <div>
+    &copy; 2026 All rights reserved<br>
+    Feel free to contact
+  </div>
+</footer>
+</body>
+</html>

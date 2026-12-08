@@ -1,0 +1,230 @@
+/* Основные цвета */
+:root {
+    --pink: #f45999;      
+    --bg-light: #fff7fb;   
+}
+
+/* ========================= ОБЩИЕ СТИЛИ ========================= */
+
+body {
+    padding-top: 80px;      
+    padding-bottom: 60px;  
+    background-color: var(--bg-light); /* фон страницы из переменной */
+    font-family: sans-serif; 
+}
+
+/* все основные заголовки */
+h1, h2, h3 {
+    color: var(--pink); 
+}
+
+/* параграфы */
+p {
+    text-align: justify; /* выравнивание текста по ширине */
+}
+
+/* ========================= Утилиты ========================= */
+
+/* универсальный отступ секций */
+.section-padding {
+    padding: 70px 0; /* сверху и снизу одинаковый отступ */
+}
+
+/* класс для розового текста */
+.pink-accent {
+    color: var(--pink);
+}
+
+/* рамка в стиле сайта */
+.border-pink {
+    border: 3px solid var(--pink); 
+    border-radius: 12px;           /* скругление углов */
+}
+
+/* ========================= ШРИФТЫ ========================= */
+
+.pinyon {
+    font-family: 'Pinyon Script', cursive; /* основной шрифт */
+    font-size: 64px; /* крупный размер */
+}
+
+#goals .pinyon {
+    font-size: 48px; /* адаптация под секцию goals */
+}
+
+/* ========================= КОНТЕЙНЕРЫ / ОТСТУПЫ ========================= */
+
+section .container,
+section > .row {
+    padding-left: 20px;  /* слева воздух */
+    padding-right: 20px; /* справа воздух */
+}
+
+/* ========================= HERO ========================= */
+
+#home {
+    overflow: hidden; /* скрывает всё, что выходит за пределы блока */
+}
+
+/* ========================= ABOUT ========================= */
+
+#about img {
+    max-width: 100%; /* не вылезают за контейнер */
+}
+
+/* ========================= WHAT I DO ========================= */
+
+#whatido {
+    background-color: var(--pink); 
+    color: #fff; 
+}
+
+
+#whatido h2 {
+    color: #fff;       
+    font-weight: bold; 
+}
+
+#whatido h3,
+#whatido p {
+    color: #fff; 
+}
+
+#whatido .card {
+    border-radius: 16px; 
+    overflow: hidden;   
+}
+
+#whatido .card-body h3,
+#whatido .card-body p {
+    color: #222; 
+}
+
+/* ========================= EXPERIENCE ========================= */
+
+#experience .container {
+    min-height: 100px; 
+}
+
+#experience .row {
+    align-items: stretch; 
+}
+
+#experience .card {
+    border-radius: 14px; 
+}
+
+.exp-card {
+    display: flex;       /* горизонтальное расположение */
+    align-items: center; 
+    padding: 10px;     
+    min-height: 120px;  
+}
+
+/* изображение внутри exp-card */
+.exp-card img {
+    width: 120px;        
+    height: 90px;         
+    object-fit: cover;   
+    border-radius: 10px;  
+    margin-right: 12px;   
+}
+
+/* ========================= GOALS ========================= */
+
+#goals {
+    background-color: var(--pink); 
+    color: #fff; 
+    padding: 25px 0; /* вертикальные отступы */
+}
+
+
+#goals h1,
+#goals h2,
+#goals h4,
+#goals li {
+    color: #fff; 
+}
+
+
+#goals h2 {
+    margin-bottom: 15px; 
+    padding-left: 20px;  
+}
+
+
+#goals ul {
+    margin-top: 0;      
+    padding-left: 10px;  
+}
+
+/* ========================= FOOTER ========================= */
+
+
+.fixed-bottom {
+    background-color: var(--pink) !important; 
+    color: #fff !important;                   
+    text-align: center;                     
+    padding: 10px 0;                      
+}
+
+/* ========================= CONTACT ========================= */
+
+
+.contact-section {
+    background-color: var(--bg-light); 
+    padding: 120px 0;                 
+    color: var(--pink);           
+}
+
+.contact-title {
+    font-family: 'Pinyon Script', cursive; 
+    font-size: 64px;                        
+    text-align: left;                     
+    margin-bottom: 70px;                   
+    color: var(--pink);                    
+}
+
+.contact-row {
+    display: flex;         
+    gap: 100px;           
+    align-items: flex-start; 
+    flex-wrap: wrap;       
+}
+
+.contact-block {
+    display: flex;
+    flex-direction: column; 
+}
+
+/* подписи (EMAIL, PHONE и т.д.) */
+.label {
+    font-weight: bold;      
+    letter-spacing: 2px;    
+    font-size: 14px;       
+    margin-bottom: 5px;    
+    color: #000;          
+}
+
+/* значения контактов */
+.value {
+    font-size: 16px;        
+    color: var(--pink);     
+}
+
+.socials {
+    display: flex;         
+    gap: 12px;              
+    align-items: center;   
+}
+
+.socials img {
+    width: 32px;            
+    height: 32px;          
+    transition: transform 0.2s; 
+}
+
+/* эффект наведения на иконки */
+.socials img:hover {
+    transform: scale(1.1); 
+}

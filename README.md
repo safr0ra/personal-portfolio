@@ -1,39 +1,25 @@
+# Personal Portfolio — First Edition (2026)
 
-# Personal Portfolio Website
+My first-year Web Technologies portfolio, developed as an academic project in spring 2026 at the Estonian Entrepreneurship University of Applied Sciences (Mainor). This archived edition preserves the original pink visual style and first-year learning goals.
 
-A responsive multi-page personal website developed as part of my university web development coursework.
+## Technologies
 
-## Project Overview
+- HTML5 and CSS3
+- Bootstrap 5.3.3
+- jQuery 3.7.1
+- Responsive layouts and reusable navigation
 
-The website presents personal information, education, experience, professional interests and career goals.
+## Run locally
 
-## Technologies Used
+From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000/`. Internet access is needed for the external Bootstrap, jQuery and Google Fonts resources.
 
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript
-- jQuery
+## GitHub Pages
 
-## Key Features
+Deploy from the `main` branch, root directory. The original HTML-only `index.php` was renamed to `index.html` for static hosting. The navigation retains its original separate HTML file and includes a static fallback. Broken project navigation and outdated GitHub links were corrected; personal phone and nonprofessional social links were removed. The original first-year content is intentionally retained.
 
-- Responsive page layouts
-- Multi-page website structure
-- Reusable navigation component
-- Dynamic navigation loading with jQuery
-- Consistent visual identity
-- Mobile-friendly interface
+- Archived demo: https://safr0ra.github.io/personal-portfolio/ (after deployment)
+- Current portfolio: https://safr0ra.github.io/
 
-## Learning Outcomes
+## Media
 
-- Responsive web development
-- Bootstrap components and layouts
-- Website navigation
-- Reusable frontend components
-- Visual consistency
-
-## Project Information
-
-Type: University academic project
-Year: 2026
-Author: Arina Safronova
+Original images are retained for review; publish only images you have permission to share. The archived site includes personal and childhood photographs.
